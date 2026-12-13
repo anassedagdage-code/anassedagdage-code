@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Anass Dagdague 👋
 
-<!--
-**anassedagdage-code/anassedagdage-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web Developer & Student** based in **Sidi Bennour, Morocco**.
 
-Here are some ideas to get you started:
+I build websites and web applications, and I'm continuously improving my skills through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** PHP
+- **Programming Languages:** Python, C
+- **Database:** SQL
+
+## 🚀 Projects
+
+- [mon-site](https://github.com/anassedagdage-code/mon-site) — Personal website project built with HTML.
+- [SHAVING](https://github.com/anassedagdage-code/SHAVING) — Web project built with JavaScript.
+- [Fruit Calculator](https://github.com/anassedagdage-code/Fruit-calculator) — Calculator project.
+- [LAMBA](https://github.com/anassedagdage-code/LAMBA) — Web project built with HTML.
+- [Versement](https://github.com/anassedagdage-code/versement-) — Web project built with HTML.
+
+## 🌱 Currently
+
+- Studying and developing my web development skills
+- Building practical projects with HTML, CSS, JavaScript, PHP, Python, C, and SQL
+- Looking to grow as a professional web developer
+
+## 📫 Contact
+
+- **Email:** [anassedagdague@gmail.com](mailto:anassedagdague@gmail.com)
+- **Location:** Sidi Bennour, Morocco
+
+---
+
+Thanks for visiting my profile!
