@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/developer-animation.gif" alt="Anass Dagdague - Web Developer animation" width="100%" />
+</p>
+
 # Hi, I'm Anass Dagdague 👋
 
 **Web Developer & Student** based in **Sidi Bennour, Morocco**.
